@@ -1,0 +1,15 @@
+name: "Koushik Machinery Rental Echo Env"
+description: "A real-world simulation of machinery rental triage and echoing."
+version: "1.0.0"
+tasks:
+  - id: "easy-rental-query"
+    difficulty: "easy"
+    rate: 100
+  - id: "medium-rental-booking"
+    difficulty: "medium"
+    rate: 500
+  - id: "hard-rental-dispute"
+    difficulty: "hard"
+    rate: 1000
+tags:
+  - openenv
